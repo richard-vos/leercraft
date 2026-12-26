@@ -54,7 +54,7 @@ function on2027_clean_name(string $name): string
 /**
  * Verdeel landen zo gelijk mogelijk over de deelnemers en kies per deelnemer
  * $aantal opeenvolgende gerechten van dat land, zodat deelnemers met hetzelfde
- * land (bij meer dan 20 deelnemers) zoveel mogelijk verschillende gerechten maken.
+ * land (bij meer deelnemers dan landen) zoveel mogelijk verschillende gerechten maken.
  *
  * @param array<int,array{id:int,aantal:int}> $participants
  * @return array<int,array{land:string,gerechten:int[]}> per deelnemer-id
@@ -73,7 +73,7 @@ function on2027_plan(array $participants, array $countries, array $existingLoad 
         $min = min($load);
         $candidates = array_keys(array_filter($load, fn($n) => $n === $min));
         $land = $candidates[random_int(0, count($candidates) - 1)];
-        $count = max(1, min(3, (int)$p['aantal']));
+        $count = max(2, min(3, (int)$p['aantal']));
         $dishes = [];
         for ($i = 0; $i < $count; $i++) {
             $dishes[] = ($cursor[$land] + $i) % 3;
@@ -98,11 +98,12 @@ function on2027_mail_body(string $naam, array $country, array $dishIdx, string $
     $dishes = $country['gerechten'];
     $lines = ["Hallo {$naam},", '',
         "Het land voor het samen eten is bekend. Jij krijgt: {$country['land']}.", '',
-        'Maak ' . count($dishIdx) . ' gerecht' . (count($dishIdx) === 1 ? '' : 'en') . ' uit dit land. Ons voorstel:', ''];
+        'Maak ' . count($dishIdx) . ' gerechten uit dit land, elk voor 5 personen. Ons voorstel:', ''];
     foreach ($dishIdx as $i) {
         $d = $dishes[$i];
         $lines[] = '* ' . $d['naam'] . ' (' . $d['soort'] . ')';
         $lines[] = '  ' . $d['beschrijving'];
+        $lines[] = '  ' . $d['hoeveelheid'];
         $lines[] = '  Ingrediënten: ' . implode(', ', $d['ingredienten']) . '.';
         $lines[] = '  Glutenvrij: ' . $d['glutenvrij'];
         $lines[] = '  Lactosevrij: ' . $d['lactosevrij'];
@@ -119,6 +120,9 @@ function on2027_mail_body(string $naam, array $country, array $dishIdx, string $
         }
         $lines[] = '';
     }
+    $lines[] = 'Liever je eigen gerecht? Dat mag: je mag ook een eigen gerecht uit ' . $country['land'] . ' maken in plaats van';
+    $lines[] = 'een van de voorstellen. Houd het aantal van ' . count($dishIdx) . ' gerechten aan, maak elk gerecht voor 5 personen en maak het bij voorkeur glutenvrij en lactosevrij.';
+    $lines[] = '';
     $lines[] = 'Let op: er eten mensen mee die glutenvrij en lactosevrij nodig hebben. Maak je gerecht daarom';
     $lines[] = 'bij voorkeur glutenvrij en lactosevrij. Lees etiketten (bouillon, sojasaus, kruidenmixen)';
     $lines[] = 'en gebruik schoon keukengerei, want ook kruimels kunnen gluten overbrengen.';

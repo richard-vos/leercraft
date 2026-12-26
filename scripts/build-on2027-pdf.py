@@ -48,8 +48,8 @@ def main():
     }
     story = [
         Paragraph('Smaakmakers zonder grenzen 2027', s['title']),
-        Paragraph('Samen eten met 20 landen. Elke deelnemer krijgt één land en maakt 1, 2 of 3 gerechtjes '
-                  'uit de drie voorstellen van dat land. Bij elk gerecht staat hoe je het glutenvrij en '
+        Paragraph('Samen eten met 30 landen. Elke deelnemer krijgt één land en maakt 2 of 3 gerechtjes, '
+                  'elk voor 5 personen, uit de drie voorstellen van dat land of een eigen gerecht uit dat land. Bij elk gerecht staat hoe je het glutenvrij en '
                   'lactosevrij maakt.', s['lead']),
         Paragraph('Let op: dit zijn praktische tips, geen medisch advies. Lees altijd de etiketten van bouillon, '
                   'sojasaus, kruidenmixen, worst en saus, want gluten en lactose zitten vaak in verwerkte producten. '
@@ -62,6 +62,7 @@ def main():
         for d in country['gerechten']:
             block.append(Paragraph(f"{esc(d['naam'])} <font size=9 color='#555555'>({esc(d['soort'])})</font>", s['dish']))
             block.append(Paragraph(esc(d['beschrijving']), s['body']))
+            block.append(Paragraph('<b>Hoeveelheid:</b> ' + esc(d['hoeveelheid']), s['body']))
             block.append(Paragraph('<b>Ingrediënten:</b> ' + esc(', '.join(d['ingredienten'])), s['body']))
             block.append(Paragraph('<b>Glutenvrij:</b> ' + esc(d['glutenvrij']), s['body']))
             block.append(Paragraph('<b>Lactosevrij:</b> ' + esc(d['lactosevrij']), s['body']))

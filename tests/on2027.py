@@ -1,15 +1,15 @@
-"""Controleert de gegevens van Smaakmakers zonder grenzen: 20 landen, 3 gerechten, volledige tips."""
+"""Controleert de gegevens van Smaakmakers zonder grenzen: 30 landen, 3 gerechten, volledige tips."""
 import json
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 data = json.loads((root / 'on2027' / 'landen.json').read_text(encoding='utf-8'))
-assert len(data) == 20, len(data)
-assert len({c['id'] for c in data}) == 20
+assert len(data) == 30, len(data)
+assert len({c['id'] for c in data}) == 30
 for c in data:
     assert len(c['gerechten']) == 3, c['land']
     for d in c['gerechten']:
-        for key in ('naam', 'soort', 'beschrijving', 'glutenvrij', 'lactosevrij'):
+        for key in ('naam', 'soort', 'beschrijving', 'hoeveelheid', 'glutenvrij', 'lactosevrij'):
             assert d[key].strip(), (c['land'], key)
         assert d['ingredienten'], (c['land'], d['naam'])
 # De geheime pagina mag niet vindbaar zijn via de hoofdsite.

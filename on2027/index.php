@@ -39,9 +39,9 @@ table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border-bottom:1p
 <main>
 <h1>Smaakmakers zonder grenzen 2027</h1>
 <p>We gaan samen eten, met een gerecht uit de hele wereld. Meld je aan, dan krijg je een land toegewezen en maak je
-<b>1, 2 of 3 gerechtjes</b> uit dat land. Alle gerechten zijn eenvoudig te maken met gewone ingrediënten en hebben een
+<b>2 of 3 gerechtjes</b> uit dat land, elk voor <b>5 personen</b>. Je mag ook je eigen gerecht uit dat land inbrengen. Alle gerechten zijn eenvoudig te maken met gewone ingrediënten en hebben een
 <b>glutenvrije en lactosevrije</b> variant.</p>
-<p><a class="btn" href="/on2027/smaakmakers-zonder-grenzen-2027.pdf" download>PDF downloaden: alle 20 landen en gerechten</a></p>
+<p><a class="btn" href="/on2027/smaakmakers-zonder-grenzen-2027.pdf" download>PDF downloaden: alle 30 landen en gerechten</a></p>
 
 <section id="mijn" class="card" hidden>
   <h2 style="margin-top:0">Jouw land</h2>
@@ -57,7 +57,6 @@ table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border-bottom:1p
     <input type="email" id="email" name="email" maxlength="190" autocomplete="email" required>
     <label>Hoeveel gerechtjes wil je maken?</label>
     <div class="choice">
-      <label><input type="radio" name="aantal" value="1"> 1</label>
       <label><input type="radio" name="aantal" value="2" checked> 2</label>
       <label><input type="radio" name="aantal" value="3"> 3</label>
     </div>
@@ -74,7 +73,8 @@ table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border-bottom:1p
   <ol>
     <li>Iedereen meldt zich aan met naam en e-mailadres.</li>
     <li>Als iedereen is aangemeld, krijgt elke deelnemer een land en ontvangt een e-mail met drie voorbeeldgerechten.</li>
-    <li>Je maakt 1, 2 of 3 gerechtjes uit je land, bij voorkeur glutenvrij en lactosevrij. De tips staan bij elk gerecht.</li>
+    <li>Je maakt 2 of 3 gerechtjes uit je land, elk voor 5 personen, bij voorkeur glutenvrij en lactosevrij. De tips en hoeveelheden staan bij elk gerecht.</li>
+    <li>Liever een eigen gerecht? Dat mag, zolang het uit jouw land komt en je het aantal gerechten en de hoeveelheid (5 personen) aanhoudt.</li>
     <li>Past je land echt niet bij je? Dan mag je <b>tot 3 keer wisselen</b> via de persoonlijke link in je e-mail.</li>
   </ol>
 </section>
@@ -99,6 +99,7 @@ table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border-bottom:1p
   <div class="dish">
     <b><?= h($d['naam']) ?> <small>(<?= h($d['soort']) ?>)</small></b>
     <?= h($d['beschrijving']) ?>
+    <div class="tip"><b style="display:inline">Hoeveelheid:</b> <?= h($d['hoeveelheid']) ?></div>
     <div class="tip"><b style="display:inline">Ingrediënten:</b> <?= h(implode(', ', $d['ingredienten'])) ?></div>
     <div class="tip"><b style="display:inline">Glutenvrij:</b> <?= h($d['glutenvrij']) ?></div>
     <div class="tip"><b style="display:inline">Lactosevrij:</b> <?= h($d['lactosevrij']) ?></div>
@@ -136,13 +137,13 @@ worst en saus, en gebruik schoon keukengerei bij coeliakie of een ernstige aller
     const render = mijn => {
       const box = $('mijnInhoud'); box.replaceChildren();
       box.append(el('p', `Hallo ${mijn.naam}, jouw land is:`), el('h3', mijn.land));
-      box.append(el('p', `Maak ${mijn.aantal} gerecht${mijn.aantal === 1 ? '' : 'en'}:`));
+      box.append(el('p', `Maak ${mijn.aantal} gerechten, elk voor 5 personen. Een eigen gerecht uit ${mijn.land} mag ook:`));
       const list = (title, dishes) => {
         if (!dishes.length) return;
         box.append(el('h4', title));
         dishes.forEach(d => {
           const w = el('div', '', 'dish');
-          w.append(el('b', `${d.naam} (${d.soort})`), el('div', d.beschrijving),
+          w.append(el('b', `${d.naam} (${d.soort})`), el('div', d.beschrijving), el('div', 'Hoeveelheid: ' + d.hoeveelheid, 'tip'),
             el('div', 'Ingrediënten: ' + d.ingredienten.join(', '), 'tip'),
             el('div', 'Glutenvrij: ' + d.glutenvrij, 'tip'), el('div', 'Lactosevrij: ' + d.lactosevrij, 'tip'));
           box.append(w);

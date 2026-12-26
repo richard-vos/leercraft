@@ -24,8 +24,8 @@ if ($naam === '' || mb_strlen($naam) > 80) {
 if (strlen($email) > 190 || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
     json_response(['ok' => false, 'error' => 'Vul een geldig e-mailadres in.'], 422);
 }
-if ($aantal < 1 || $aantal > 3) {
-    json_response(['ok' => false, 'error' => 'Kies 1, 2 of 3 gerechtjes.'], 422);
+if ($aantal < 2 || $aantal > 3) {
+    json_response(['ok' => false, 'error' => 'Kies 2 of 3 gerechtjes.'], 422);
 }
 
 $pdo = db();

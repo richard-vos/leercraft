@@ -43,7 +43,7 @@ if ($method === 'POST') {
     if ($new === null) {
         json_response(['ok' => false, 'error' => 'Er zijn geen andere landen meer beschikbaar.'], 409);
     }
-    $count = max(1, min(3, (int)$row['aantal']));
+    $count = max(2, min(3, (int)$row['aantal']));
     $dishes = range(0, $count - 1);
     $had = array_filter(explode(',', (string)$row['vorige_landen']), 'strlen');
     $had[] = (string)$row['land_id'];
