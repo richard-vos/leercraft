@@ -31,7 +31,7 @@ jobs:
       - name: Node-versie controleren
         run: node --version
       - name: PHP-syntax controleren
-        run: find api tests spellen winkel -name '*.php' -print0 | xargs -0 -n1 php -l
+        run: find api tests spellen winkel on2027 -name '*.php' -print0 | xargs -0 -n1 php -l
       - name: Spel-startpaginas controleren
         run: php tests/game-routes.php
       - name: Zoekmachinegegevens en sitemap controleren
