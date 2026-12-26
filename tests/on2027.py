@@ -12,7 +12,7 @@ for c in data:
         for key in ('naam', 'soort', 'beschrijving', 'hoeveelheid', 'glutenvrij', 'lactosevrij'):
             assert d[key].strip(), (c['land'], key)
         assert d['ingredienten'], (c['land'], d['naam'])
-        assert d['hoeveelheid'].startswith('Voor 5 personen: '), d['naam']
+        assert d['hoeveelheid'].startswith('Voor 5 personen, in hapjesformaat: '), d['naam']
         # Elk ingrediënt heeft een hoeveelheid (getal) of is expliciet een kruid/blik/bosje.
         for ing in d['ingredienten']:
             assert any(ch.isdigit() for ch in ing), (d['naam'], ing)

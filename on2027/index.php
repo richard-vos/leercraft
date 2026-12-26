@@ -66,7 +66,7 @@ a{color:#7a2fd0}
 <main>
 <h1><span class="em">🌈</span> Smaakmakers zonder grenzen 2027 <span class="em">🦄</span></h1>
 <p>We gaan samen eten, met een gerecht uit de hele wereld. Meld je aan, dan krijg je een land toegewezen en maak je
-<b>2 of 3 gerechtjes</b> uit dat land, elk voor <b>5 personen</b>. Je mag ook je eigen gerecht uit dat land inbrengen. Alle gerechten zijn eenvoudig te maken met gewone ingrediënten en hebben een
+<b>2 of 3 gerechtjes</b> uit dat land, elk in <b>hapjesformaat voor 5 personen</b> (proefporties). Je mag ook je eigen gerecht uit dat land inbrengen. Alle gerechten zijn eenvoudig te maken met gewone ingrediënten en hebben een
 <b>glutenvrije en lactosevrije</b> variant.</p>
 
 <section id="mijn" class="card" hidden>
@@ -99,8 +99,8 @@ a{color:#7a2fd0}
   <ol>
     <li>Iedereen meldt zich aan met naam en e-mailadres.</li>
     <li>Als iedereen is aangemeld, krijgt elke deelnemer een land en ontvangt een e-mail met drie voorbeeldgerechten.</li>
-    <li>Je maakt 2 of 3 gerechtjes uit je land, elk voor 5 personen, bij voorkeur glutenvrij en lactosevrij. De tips en hoeveelheden staan bij elk gerecht.</li>
-    <li>Liever een eigen gerecht? Dat mag, zolang het uit jouw land komt en je het aantal gerechten en de hoeveelheid (5 personen) aanhoudt.</li>
+    <li>Je maakt 2 of 3 gerechtjes uit je land, elk in hapjesformaat voor 5 personen, bij voorkeur glutenvrij en lactosevrij. De tips en hoeveelheden staan bij elk gerecht.</li>
+    <li>Liever een eigen gerecht? Dat mag, zolang het uit jouw land komt en je het aantal gerechten en de hoeveelheid (hapjesformaat, 5 personen) aanhoudt.</li>
     <li>Past je land echt niet bij je? Dan mag je <b>tot 3 keer wisselen</b> via de persoonlijke link in je e-mail.</li>
   </ol>
 </section>
@@ -126,7 +126,7 @@ a{color:#7a2fd0}
     <b><?= h($d['naam']) ?> <small>(<?= h($d['soort']) ?>)</small></b>
     <?= h($d['beschrijving']) ?>
     <div class="tip"><b style="display:inline">Hoeveelheid:</b> <?= h($d['hoeveelheid']) ?></div>
-    <div class="tip"><b style="display:inline">Ingrediënten voor 5 personen:</b> <?= h(implode(', ', $d['ingredienten'])) ?></div>
+    <div class="tip"><b style="display:inline">Ingrediënten (hapjesformaat, 5 personen):</b> <?= h(implode(', ', $d['ingredienten'])) ?></div>
     <div class="tip"><b style="display:inline">Glutenvrij:</b> <?= h($d['glutenvrij']) ?></div>
     <div class="tip"><b style="display:inline">Lactosevrij:</b> <?= h($d['lactosevrij']) ?></div>
   </div>
@@ -134,7 +134,7 @@ a{color:#7a2fd0}
 </details>
 <?php endforeach; ?>
 <p><small>Dit zijn praktische tips, geen medisch advies. Lees altijd de etiketten van bouillon, sojasaus, kruidenmixen,
-worst en saus, en gebruik schoon keukengerei bij coeliakie of een ernstige allergie. Alle hoeveelheden zijn voor 5 personen; zout, peper en olie of boter om in te bakken zijn niet meegeteld.</small></p>
+worst en saus, en gebruik schoon keukengerei bij coeliakie of een ernstige allergie. Alle hoeveelheden zijn hapjesformaat (proefporties) voor 5 personen; zout, peper en olie of boter om in te bakken zijn niet meegeteld.</small></p>
 <p style="text-align:center;margin-top:28px"><a class="btn" href="/on2027/smaakmakers-zonder-grenzen-2027.pdf" download>✨ PDF downloaden: alle 30 landen en gerechten ✨</a></p>
 </main>
 
@@ -164,14 +164,14 @@ worst en saus, en gebruik schoon keukengerei bij coeliakie of een ernstige aller
     const render = mijn => {
       const box = $('mijnInhoud'); box.replaceChildren();
       box.append(el('p', `Hallo ${mijn.naam}, jouw land is:`), el('h3', mijn.land));
-      box.append(el('p', `Maak ${mijn.aantal} gerechten, elk voor 5 personen. Een eigen gerecht uit ${mijn.land} mag ook:`));
+      box.append(el('p', `Maak ${mijn.aantal} gerechten, elk in hapjesformaat voor 5 personen. Een eigen gerecht uit ${mijn.land} mag ook:`));
       const list = (title, dishes) => {
         if (!dishes.length) return;
         box.append(el('h4', title));
         dishes.forEach(d => {
           const w = el('div', '', 'dish');
           w.append(el('b', `${d.naam} (${d.soort})`), el('div', d.beschrijving), el('div', 'Hoeveelheid: ' + d.hoeveelheid, 'tip'),
-            el('div', 'Ingrediënten voor 5 personen: ' + d.ingredienten.join(', '), 'tip'),
+            el('div', 'Ingrediënten (hapjesformaat, 5 personen): ' + d.ingredienten.join(', '), 'tip'),
             el('div', 'Glutenvrij: ' + d.glutenvrij, 'tip'), el('div', 'Lactosevrij: ' + d.lactosevrij, 'tip'));
           box.append(w);
         });

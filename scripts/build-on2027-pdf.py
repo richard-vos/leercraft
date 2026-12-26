@@ -49,12 +49,12 @@ def main():
     story = [
         Paragraph('Smaakmakers zonder grenzen 2027', s['title']),
         Paragraph('Samen eten met 30 landen. Elke deelnemer krijgt één land en maakt 2 of 3 gerechtjes, '
-                  'elk voor 5 personen, uit de drie voorstellen van dat land of een eigen gerecht uit dat land. Bij elk gerecht staat hoe je het glutenvrij en '
+                  'elk in hapjesformaat (proefporties) voor 5 personen, uit de drie voorstellen van dat land of een eigen gerecht uit dat land. Bij elk gerecht staat hoe je het glutenvrij en '
                   'lactosevrij maakt.', s['lead']),
         Paragraph('Let op: dit zijn praktische tips, geen medisch advies. Lees altijd de etiketten van bouillon, '
                   'sojasaus, kruidenmixen, worst en saus, want gluten en lactose zitten vaak in verwerkte producten. '
                   'Bij coeliakie of een ernstige allergie: gebruik schoon keukengerei en bak niet in olie waarin '
-                  'gluten is gebakken. Alle hoeveelheden zijn voor 5 personen; zout, peper en olie of boter om in te bakken zijn niet meegeteld.', s['small']),
+                  'gluten is gebakken. Alle hoeveelheden zijn hapjesformaat (proefporties) voor 5 personen; zout, peper en olie of boter om in te bakken zijn niet meegeteld.', s['small']),
         Spacer(1, 4 * mm),
     ]
     rainbow = ['#d6246e', '#e8731a', '#b8920a', '#0f9b83', '#1f7fc4', '#6a3de8']
@@ -66,7 +66,7 @@ def main():
             block.append(Paragraph(f"{esc(d['naam'])} <font size=9 color='#555555'>({esc(d['soort'])})</font>", s['dish']))
             block.append(Paragraph(esc(d['beschrijving']), s['body']))
             block.append(Paragraph('<b>Hoeveelheid:</b> ' + esc(d['hoeveelheid']), s['body']))
-            block.append(Paragraph('<b>Ingrediënten voor 5 personen:</b> ' + esc(', '.join(d['ingredienten'])), s['body']))
+            block.append(Paragraph('<b>Ingrediënten (hapjesformaat, 5 personen):</b> ' + esc(', '.join(d['ingredienten'])), s['body']))
             block.append(Paragraph('<b>Glutenvrij:</b> ' + esc(d['glutenvrij']), s['body']))
             block.append(Paragraph('<b>Lactosevrij:</b> ' + esc(d['lactosevrij']), s['body']))
         story.append(KeepTogether(block))

@@ -98,13 +98,13 @@ function on2027_mail_body(string $naam, array $country, array $dishIdx, string $
     $dishes = $country['gerechten'];
     $lines = ["Hallo {$naam},", '',
         "Het land voor het samen eten is bekend. Jij krijgt: {$country['land']}.", '',
-        'Maak ' . count($dishIdx) . ' gerechten uit dit land, elk voor 5 personen. Ons voorstel:', ''];
+        'Maak ' . count($dishIdx) . ' gerechten uit dit land, elk in hapjesformaat voor 5 personen. Ons voorstel:', ''];
     foreach ($dishIdx as $i) {
         $d = $dishes[$i];
         $lines[] = '* ' . $d['naam'] . ' (' . $d['soort'] . ')';
         $lines[] = '  ' . $d['beschrijving'];
         $lines[] = '  ' . $d['hoeveelheid'];
-        $lines[] = '  Ingrediënten voor 5 personen: ' . implode(', ', $d['ingredienten']) . '.';
+        $lines[] = '  Ingrediënten (hapjesformaat, 5 personen): ' . implode(', ', $d['ingredienten']) . '.';
         $lines[] = '  Glutenvrij: ' . $d['glutenvrij'];
         $lines[] = '  Lactosevrij: ' . $d['lactosevrij'];
         $lines[] = '';
@@ -121,7 +121,7 @@ function on2027_mail_body(string $naam, array $country, array $dishIdx, string $
         $lines[] = '';
     }
     $lines[] = 'Liever je eigen gerecht? Dat mag: je mag ook een eigen gerecht uit ' . $country['land'] . ' maken in plaats van';
-    $lines[] = 'een van de voorstellen. Houd het aantal van ' . count($dishIdx) . ' gerechten aan, maak elk gerecht voor 5 personen en maak het bij voorkeur glutenvrij en lactosevrij.';
+    $lines[] = 'een van de voorstellen. Houd het aantal van ' . count($dishIdx) . ' gerechten aan, maak elk gerecht in hapjesformaat voor 5 personen en maak het bij voorkeur glutenvrij en lactosevrij.';
     $lines[] = '';
     $lines[] = 'Let op: er eten mensen mee die glutenvrij en lactosevrij nodig hebben. Maak je gerecht daarom';
     $lines[] = 'bij voorkeur glutenvrij en lactosevrij. Lees etiketten (bouillon, sojasaus, kruidenmixen)';
