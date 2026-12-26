@@ -11,7 +11,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer
+from reportlab.platypus import HRFlowable, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer
 
 ROOT = Path(__file__).resolve().parents[1]
 FONT_CANDIDATES = [
@@ -37,7 +37,7 @@ def esc(text):
 def main():
     register_fonts()
     countries = json.loads((ROOT / 'on2027' / 'landen.json').read_text(encoding='utf-8'))
-    green, dark, grey = HexColor('#2f6b2f'), HexColor('#1f2a1f'), HexColor('#555555')
+    green, dark, grey = HexColor('#8a2fc2'), HexColor('#1f2a1f'), HexColor('#555555')
     s = {
         'title': ParagraphStyle('t', fontName='Body-Bold', fontSize=24, leading=28, textColor=green, spaceAfter=6),
         'lead': ParagraphStyle('l', fontName='Body', fontSize=11, leading=15, textColor=dark, spaceAfter=8),
@@ -57,8 +57,11 @@ def main():
                   'gluten is gebakken.', s['small']),
         Spacer(1, 4 * mm),
     ]
-    for country in countries:
-        block = [Paragraph(esc(country['land']), s['country'])]
+    rainbow = ['#d6246e', '#e8731a', '#b8920a', '#0f9b83', '#1f7fc4', '#6a3de8']
+    for number, country in enumerate(countries):
+        color = rainbow[number % len(rainbow)]
+        block = [Paragraph(f"<font color='{color}'>{esc(country['land'])}</font>", s['country']),
+                 HRFlowable(width='100%', thickness=2.5, color=HexColor(color), spaceAfter=2)]
         for d in country['gerechten']:
             block.append(Paragraph(f"{esc(d['naam'])} <font size=9 color='#555555'>({esc(d['soort'])})</font>", s['dish']))
             block.append(Paragraph(esc(d['beschrijving']), s['body']))

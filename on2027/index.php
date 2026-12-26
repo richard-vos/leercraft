@@ -14,34 +14,61 @@ function h(string $s): string { return htmlspecialchars($s, ENT_QUOTES | ENT_SUB
 <meta name="robots" content="noindex, nofollow, noarchive">
 <title>Smaakmakers zonder grenzen 2027</title>
 <style>
-:root{--g:#2f6b2f;--bg:#f6f4ec;--ink:#1f2a1f;--line:#d8d3c0}
+:root{--ink:#2a1245;--pink:#ff6ec7;--purple:#8e5cf7;--blue:#4cc9f0;--mint:#5eead4;--yellow:#ffd93d;--orange:#ff9a5a;
+--rainbow:linear-gradient(90deg,#ff5fa2,#ff9a5a,#ffd93d,#5eead4,#4cc9f0,#8e5cf7,#ff5fa2)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Arial,sans-serif}
-main{max-width:860px;margin:0 auto;padding:20px 16px 60px}
-h1{color:var(--g);margin:.2em 0}h2{color:var(--g);margin-top:1.6em}
-.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
-label{display:block;font-weight:600;margin-top:12px}
-input[type=text],input[type=email]{width:100%;padding:10px;border:1px solid #999;border-radius:6px;font:inherit}
-.choice{display:flex;gap:10px;margin-top:6px}.choice label{font-weight:400;margin:0;border:1px solid #999;border-radius:6px;padding:8px 16px;background:#fff}
-button,.btn{background:var(--g);color:#fff;border:0;border-radius:6px;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
-button.alt{background:#fff;color:var(--g);border:1px solid var(--g)}button.danger{background:#a33}
+body{margin:0;color:var(--ink);font:16px/1.55 "Trebuchet MS",system-ui,Arial,sans-serif;min-height:100vh;
+background:linear-gradient(135deg,#ffd6f0,#e0d4ff,#cdefff,#d4fff0,#fff3c4,#ffd6f0);background-size:400% 400%;animation:drift 18s ease infinite}
+@keyframes drift{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+body:before,body:after{content:"✨";position:fixed;font-size:34px;opacity:.55;pointer-events:none;z-index:0;animation:float 6s ease-in-out infinite}
+body:before{top:12%;left:3%}body:after{content:"🦄";bottom:8%;right:3%;font-size:44px;animation-delay:-3s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-14px) rotate(6deg)}}
+main{max-width:860px;margin:0 auto;padding:20px 16px 60px;position:relative;z-index:1}
+h1{font-size:clamp(2rem,7vw,3.2rem);line-height:1.1;margin:.3em 0;text-align:center;color:#c2288a;
+background:var(--rainbow);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 6s linear infinite;
+filter:drop-shadow(0 2px 0 rgba(255,255,255,.8))}
+.em{-webkit-text-fill-color:initial;display:inline-block;filter:none}
+@keyframes shine{to{background-position:200% center}}
+h2{color:#7a2fd0;margin-top:1.6em;text-shadow:2px 2px 0 #fff}
+.card{background:rgba(255,255,255,.92);border:4px solid transparent;border-radius:22px;padding:18px;margin:16px 0;
+background-image:linear-gradient(rgba(255,255,255,.94),rgba(255,255,255,.94)),var(--rainbow);background-origin:border-box;background-clip:padding-box,border-box;
+box-shadow:0 8px 24px rgba(142,92,247,.25)}
+label{display:block;font-weight:700;margin-top:12px}
+input[type=text],input[type=email]{width:100%;padding:11px;border:3px solid #c9a7ff;border-radius:14px;font:inherit;background:#fff;color:var(--ink)}
+input[type=text]:focus,input[type=email]:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 4px rgba(255,110,199,.3)}
+.choice{display:flex;gap:10px;margin-top:6px}
+.choice label{font-weight:700;margin:0;border:3px solid #c9a7ff;border-radius:999px;padding:8px 22px;background:#fff;cursor:pointer}
+.choice label:has(input:checked){background:linear-gradient(90deg,#ffd6f0,#d4e8ff);border-color:var(--pink)}
+button,.btn{background:linear-gradient(90deg,#c2288a,#7a2fd0,#2a7fd0);background-size:200% auto;color:#fff;border:0;border-radius:999px;padding:12px 22px;
+font:inherit;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block;box-shadow:0 5px 0 #4b1d8f,0 8px 16px rgba(122,47,208,.35);transition:transform .15s,background-position .4s}
+button:hover,.btn:hover{background-position:100% 0;transform:translateY(-2px) rotate(-1deg)}
+button:active,.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #4b1d8f}
+button.alt{background:#fff;color:#7a2fd0;border:3px solid #7a2fd0;box-shadow:0 4px 0 #c9a7ff}
+button.danger{background:linear-gradient(90deg,#d6246e,#ff6b3d);box-shadow:0 5px 0 #8f1d3f}
 button:disabled{opacity:.5;cursor:default}
 .hp{position:absolute;left:-9999px}
-.msg{margin-top:10px;font-weight:600}.err{color:#a33}.ok{color:var(--g)}
-details{border-top:1px solid var(--line);padding:8px 0}summary{cursor:pointer;font-weight:700}
-.dish{margin:10px 0 0 4px}.dish b{display:block}.tip{font-size:.92em;margin:2px 0}
-small,.muted{color:#555}
-table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border-bottom:1px solid var(--line);padding:6px;text-align:left}
+.msg{margin-top:10px;font-weight:700}.err{color:#b4123f}.ok{color:#0f7a5c}
+details{border-left:8px solid var(--pink);border-radius:14px;background:rgba(255,255,255,.88);padding:8px 14px;margin:10px 0;box-shadow:0 3px 10px rgba(142,92,247,.15)}
+details:nth-of-type(6n+1){border-color:#ff5fa2}details:nth-of-type(6n+2){border-color:#ff9a5a}details:nth-of-type(6n+3){border-color:#f5c400}
+details:nth-of-type(6n+4){border-color:#2fd4b8}details:nth-of-type(6n+5){border-color:#4cc9f0}details:nth-of-type(6n){border-color:#8e5cf7}
+summary{cursor:pointer;font-weight:800;font-size:1.1em;padding:4px 0}
+details[open] summary{color:#c2288a}
+.dish{margin:12px 0 0 4px;padding-left:10px;border-left:3px dotted #c9a7ff}.dish b{display:block;color:#7a2fd0}
+.tip{font-size:.92em;margin:2px 0}.tip b{color:#c2288a}
+small,.muted{color:#5b4a78}
+table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border-bottom:2px dotted #c9a7ff;padding:6px;text-align:left}
+a{color:#7a2fd0}
 [hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){body,h1,body:before,body:after{animation:none}}
 </style>
 </head>
 <body>
 <main>
-<h1>Smaakmakers zonder grenzen 2027</h1>
+<h1><span class="em">🌈</span> Smaakmakers zonder grenzen 2027 <span class="em">🦄</span></h1>
 <p>We gaan samen eten, met een gerecht uit de hele wereld. Meld je aan, dan krijg je een land toegewezen en maak je
 <b>2 of 3 gerechtjes</b> uit dat land, elk voor <b>5 personen</b>. Je mag ook je eigen gerecht uit dat land inbrengen. Alle gerechten zijn eenvoudig te maken met gewone ingrediënten en hebben een
 <b>glutenvrije en lactosevrije</b> variant.</p>
-<p><a class="btn" href="/on2027/smaakmakers-zonder-grenzen-2027.pdf" download>PDF downloaden: alle 30 landen en gerechten</a></p>
+<p><a class="btn" href="/on2027/smaakmakers-zonder-grenzen-2027.pdf" download>✨ PDF downloaden: alle 30 landen en gerechten ✨</a></p>
 
 <section id="mijn" class="card" hidden>
   <h2 style="margin-top:0">Jouw land</h2>
