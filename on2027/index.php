@@ -126,7 +126,7 @@ a{color:#7a2fd0}
     <b><?= h($d['naam']) ?> <small>(<?= h($d['soort']) ?>)</small></b>
     <?= h($d['beschrijving']) ?>
     <div class="tip"><b style="display:inline">Hoeveelheid:</b> <?= h($d['hoeveelheid']) ?></div>
-    <div class="tip"><b style="display:inline">Ingrediënten:</b> <?= h(implode(', ', $d['ingredienten'])) ?></div>
+    <div class="tip"><b style="display:inline">Ingrediënten voor 5 personen:</b> <?= h(implode(', ', $d['ingredienten'])) ?></div>
     <div class="tip"><b style="display:inline">Glutenvrij:</b> <?= h($d['glutenvrij']) ?></div>
     <div class="tip"><b style="display:inline">Lactosevrij:</b> <?= h($d['lactosevrij']) ?></div>
   </div>
@@ -134,7 +134,7 @@ a{color:#7a2fd0}
 </details>
 <?php endforeach; ?>
 <p><small>Dit zijn praktische tips, geen medisch advies. Lees altijd de etiketten van bouillon, sojasaus, kruidenmixen,
-worst en saus, en gebruik schoon keukengerei bij coeliakie of een ernstige allergie.</small></p>
+worst en saus, en gebruik schoon keukengerei bij coeliakie of een ernstige allergie. Alle hoeveelheden zijn voor 5 personen; zout, peper en olie of boter om in te bakken zijn niet meegeteld.</small></p>
 <p style="text-align:center;margin-top:28px"><a class="btn" href="/on2027/smaakmakers-zonder-grenzen-2027.pdf" download>✨ PDF downloaden: alle 30 landen en gerechten ✨</a></p>
 </main>
 
@@ -171,7 +171,7 @@ worst en saus, en gebruik schoon keukengerei bij coeliakie of een ernstige aller
         dishes.forEach(d => {
           const w = el('div', '', 'dish');
           w.append(el('b', `${d.naam} (${d.soort})`), el('div', d.beschrijving), el('div', 'Hoeveelheid: ' + d.hoeveelheid, 'tip'),
-            el('div', 'Ingrediënten: ' + d.ingredienten.join(', '), 'tip'),
+            el('div', 'Ingrediënten voor 5 personen: ' + d.ingredienten.join(', '), 'tip'),
             el('div', 'Glutenvrij: ' + d.glutenvrij, 'tip'), el('div', 'Lactosevrij: ' + d.lactosevrij, 'tip'));
           box.append(w);
         });

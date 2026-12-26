@@ -104,7 +104,7 @@ function on2027_mail_body(string $naam, array $country, array $dishIdx, string $
         $lines[] = '* ' . $d['naam'] . ' (' . $d['soort'] . ')';
         $lines[] = '  ' . $d['beschrijving'];
         $lines[] = '  ' . $d['hoeveelheid'];
-        $lines[] = '  Ingrediënten: ' . implode(', ', $d['ingredienten']) . '.';
+        $lines[] = '  Ingrediënten voor 5 personen: ' . implode(', ', $d['ingredienten']) . '.';
         $lines[] = '  Glutenvrij: ' . $d['glutenvrij'];
         $lines[] = '  Lactosevrij: ' . $d['lactosevrij'];
         $lines[] = '';

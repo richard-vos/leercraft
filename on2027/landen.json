@@ -7,13 +7,13 @@
 "naam": "Bruschetta met tomaat en basilicum",
 "soort": "Voorgerecht",
 "beschrijving": "Geroosterd brood met verse tomaat, knoflook, basilicum en olijfolie.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: 15 sneetjes (3 per persoon).",
 "ingredienten": [
-"brood",
-"tomaat",
-"knoflook",
-"basilicum",
-"olijfolie"
+"15 sneetjes brood (ca. 400 g stokbrood)",
+"600 g tomaat",
+"2 tenen knoflook",
+"1 bosje basilicum",
+"4 el olijfolie"
 ],
 "glutenvrij": "Gebruik glutenvrij brood, of geroosterde plakken polenta als basis.",
 "lactosevrij": "Van nature lactosevrij."
@@ -22,15 +22,15 @@
 "naam": "Risotto met champignons",
 "soort": "Hoofdgerecht",
 "beschrijving": "Romige rijst met champignons, witte wijn en bouillon.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,2 kg).",
 "ingredienten": [
-"risottorijst",
-"champignons",
-"ui",
-"bouillon",
-"witte wijn",
-"parmezaan",
-"boter"
+"400 g risottorijst",
+"500 g champignons",
+"1 ui",
+"1,5 liter bouillon",
+"150 ml witte wijn",
+"60 g parmezaan",
+"40 g boter"
 ],
 "glutenvrij": "Rijst is van nature glutenvrij. Controleer de bouillon: blokjes bevatten soms gluten.",
 "lactosevrij": "Bak in olijfolie in plaats van boter. Lang gerijpte parmezaan bevat nauwelijks lactose; laat hem anders weg of gebruik gistvlokken."
@@ -39,14 +39,14 @@
 "naam": "Tiramisu",
 "soort": "Nagerecht",
 "beschrijving": "Laagjes koffie, mascarpone-crème en cacao.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties in een schaal van ca. 20 × 20 cm.",
 "ingredienten": [
-"mascarpone",
-"eieren",
-"koffie",
-"lange vingers",
-"cacao",
-"suiker"
+"250 g mascarpone",
+"3 eieren",
+"200 ml sterke koffie",
+"150 g lange vingers (ca. 20 stuks)",
+"2 el cacao",
+"60 g suiker"
 ],
 "glutenvrij": "Gebruik glutenvrije lange vingers of glutenvrije biscuit.",
 "lactosevrij": "Gebruik lactosevrije mascarpone of een plantaardige roomkaas."
@@ -61,14 +61,14 @@
 "naam": "Franse uiensoep",
 "soort": "Voorgerecht",
 "beschrijving": "Langzaam gesmoorde uien in bouillon met een korst van kaas op brood.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: 5 kommen (ca. 1,5 liter).",
 "ingredienten": [
-"uien",
-"bouillon",
-"witte wijn",
-"brood",
-"geraspte kaas",
-"boter"
+"1 kg uien",
+"1,2 liter bouillon",
+"150 ml witte wijn",
+"5 sneetjes brood",
+"150 g geraspte kaas",
+"30 g boter"
 ],
 "glutenvrij": "Gebruik glutenvrij brood en een glutenvrije bouillon.",
 "lactosevrij": "Smoor de uien in olijfolie. Gebruik lactosevrije of plantaardige geraspte kaas, of laat de kaas weg."
@@ -77,15 +77,15 @@
 "naam": "Ratatouille",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gestoofde groenten uit de oven of pan, met tijm en olijfolie.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,2 kg).",
 "ingredienten": [
-"courgette",
-"aubergine",
-"paprika",
-"tomaat",
-"ui",
-"tijm",
-"olijfolie"
+"2 courgettes (ca. 500 g)",
+"1 aubergine (ca. 300 g)",
+"2 paprika's",
+"500 g tomaat",
+"1 ui",
+"2 tl tijm",
+"4 el olijfolie"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij."
@@ -94,12 +94,12 @@
 "naam": "Crème brûlée",
 "soort": "Nagerecht",
 "beschrijving": "Vanillecrème met een knapperige suikerlaag.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: 5 ramequins van ca. 150 ml.",
 "ingredienten": [
-"room",
-"eigeel",
-"suiker",
-"vanille"
+"500 ml room",
+"5 eigelen",
+"75 g suiker (plus 5 tl om te branden)",
+"1 vanillestokje of 1 tl vanille-extract"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Gebruik lactosevrije room of kokosroom."
@@ -114,13 +114,13 @@
 "naam": "Tortilla española",
 "soort": "Hapje",
 "beschrijving": "Dikke aardappel-omelet met gebakken ui.",
-"hoeveelheid": "Voor 5 personen: ca. 15 stuks (3 per persoon).",
+"hoeveelheid": "Voor 5 personen: 1 tortilla van 24 cm, in 10 stukjes.",
 "ingredienten": [
-"aardappel",
-"eieren",
-"ui",
-"olijfolie",
-"zout"
+"800 g aardappel",
+"6 eieren",
+"2 uien",
+"100 ml olijfolie",
+"1 tl zout"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij."
@@ -129,13 +129,13 @@
 "naam": "Gambas al ajillo",
 "soort": "Hapje",
 "beschrijving": "Garnalen in knoflookolie met chilivlokken en peterselie.",
-"hoeveelheid": "Voor 5 personen: ca. 15 stuks (3 per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 120 g garnalen per persoon).",
 "ingredienten": [
-"garnalen",
-"knoflook",
-"olijfolie",
-"chilivlokken",
-"peterselie"
+"600 g garnalen (gepeld)",
+"6 tenen knoflook",
+"100 ml olijfolie",
+"1 tl chilivlokken",
+"1 bosje peterselie"
 ],
 "glutenvrij": "Van nature glutenvrij. Serveer met glutenvrij brood of zonder brood.",
 "lactosevrij": "Van nature lactosevrij."
@@ -144,14 +144,15 @@
 "naam": "Churros met chocoladesaus",
 "soort": "Nagerecht",
 "beschrijving": "Gefrituurd spritsdeeg met suiker en kaneel, met warme chocolade.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: ca. 25 churros met saus.",
 "ingredienten": [
-"bloem",
-"water",
-"zout",
-"suiker",
-"kaneel",
-"pure chocolade"
+"250 g bloem",
+"250 ml water",
+"1 tl zout",
+"50 g suiker",
+"2 tl kaneel",
+"200 g pure chocolade (plus 150 ml melk of plantaardige drank voor de saus)",
+"ca. 1 liter frituurolie"
 ],
 "glutenvrij": "Gebruik een glutenvrije bloemmix; het deeg wordt iets brozer. Frituur in schone olie, niet samen met gluten.",
 "lactosevrij": "De churros zelf zijn lactosevrij. Maak de saus met pure chocolade en een plantaardige drank; controleer of de chocolade melkvrij is."
@@ -166,13 +167,13 @@
 "naam": "Tzatziki met pita",
 "soort": "Voorgerecht",
 "beschrijving": "Yoghurt met komkommer en knoflook, met warm brood.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: ca. 600 g tzatziki met 5 pita's.",
 "ingredienten": [
-"Griekse yoghurt",
-"komkommer",
-"knoflook",
-"olijfolie",
-"pita"
+"500 g Griekse yoghurt",
+"1 komkommer (ca. 300 g)",
+"2 tenen knoflook",
+"2 el olijfolie",
+"5 pita's"
 ],
 "glutenvrij": "Serveer met glutenvrije pita of met groentesticks.",
 "lactosevrij": "Gebruik lactosevrije yoghurt of kokos- of sojayoghurt."
@@ -181,15 +182,15 @@
 "naam": "Griekse salade",
 "soort": "Voorgerecht",
 "beschrijving": "Tomaat, komkommer, rode ui, olijven en feta.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1 kg).",
 "ingredienten": [
-"tomaat",
-"komkommer",
-"rode ui",
-"olijven",
-"feta",
-"oregano",
-"olijfolie"
+"500 g tomaat",
+"1 komkommer (ca. 300 g)",
+"1 rode ui",
+"100 g olijven",
+"200 g feta",
+"1 tl oregano",
+"3 el olijfolie"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Laat de feta weg of gebruik een plantaardige variant."
@@ -198,13 +199,13 @@
 "naam": "Kipsouvlaki",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gegrilde kipspiesjes met citroen en oregano.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 10 spiesjes (2 per persoon).",
 "ingredienten": [
-"kipfilet",
-"citroen",
-"oregano",
-"knoflook",
-"olijfolie"
+"800 g kipfilet",
+"2 citroenen",
+"2 tl oregano",
+"3 tenen knoflook",
+"4 el olijfolie"
 ],
 "glutenvrij": "Van nature glutenvrij. Serveer met rijst, aardappel of glutenvrije pita.",
 "lactosevrij": "Van nature lactosevrij."
@@ -219,14 +220,15 @@
 "naam": "Caldo verde",
 "soort": "Voorgerecht",
 "beschrijving": "Aardappelsoep met fijngesneden boerenkool en plakjes chorizo.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: ca. 1,5 liter (5 kommen).",
 "ingredienten": [
-"aardappel",
-"boerenkool",
-"ui",
-"knoflook",
-"chorizo",
-"olijfolie"
+"700 g aardappel",
+"300 g boerenkool",
+"1 ui",
+"2 tenen knoflook",
+"150 g chorizo",
+"3 el olijfolie",
+"1 liter water of bouillon"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer het etiket van de chorizo.",
 "lactosevrij": "Van nature lactosevrij. Controleer het etiket van de chorizo."
@@ -235,14 +237,14 @@
 "naam": "Frango piri-piri",
 "soort": "Hoofdgerecht",
 "beschrijving": "Kip met een pittige marinade van chili, knoflook en citroen.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,2 kg kip).",
 "ingredienten": [
-"kip",
-"chilipeper",
-"knoflook",
-"citroen",
-"paprikapoeder",
-"olijfolie"
+"1,2 kg kipdelen (bijvoorbeeld dijfilet)",
+"2 rode pepers of 2 tl chilivlokken",
+"4 tenen knoflook",
+"2 citroenen",
+"2 tl paprikapoeder",
+"4 el olijfolie"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer een kant-en-klare piri-pirisaus op gluten.",
 "lactosevrij": "Van nature lactosevrij."
@@ -251,14 +253,14 @@
 "naam": "Arroz doce",
 "soort": "Nagerecht",
 "beschrijving": "Zoete rijstpudding met citroenschil en kaneel.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1 liter).",
 "ingredienten": [
-"rijst",
-"melk",
-"suiker",
-"citroenschil",
-"eigeel",
-"kaneel"
+"200 g puddingrijst",
+"1 liter melk",
+"100 g suiker",
+"schil van 1 citroen",
+"3 eigelen",
+"2 tl kaneel"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Gebruik lactosevrije melk of haverdrink."
@@ -273,14 +275,14 @@
 "naam": "Kartoffelsalat",
 "soort": "Bijgerecht",
 "beschrijving": "Lauwe aardappelsalade met bouillon, azijn, ui en mosterd.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 120 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1 kg).",
 "ingredienten": [
-"aardappel",
-"bouillon",
-"azijn",
-"ui",
-"mosterd",
-"augurk"
+"1 kg vastkokende aardappel",
+"200 ml bouillon",
+"3 el azijn",
+"1 ui",
+"2 tl mosterd",
+"4 augurken"
 ],
 "glutenvrij": "Controleer de bouillon en de mosterd op gluten.",
 "lactosevrij": "Van nature lactosevrij."
@@ -289,12 +291,12 @@
 "naam": "Bratwurst met zuurkool",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gebakken worst met zuurkool en mosterd.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 worsten (ca. 750 g) met 700 g zuurkool.",
 "ingredienten": [
-"bratwurst",
-"zuurkool",
-"mosterd",
-"ui"
+"5 bratwursten (ca. 750 g)",
+"700 g zuurkool",
+"2 el mosterd",
+"1 ui"
 ],
 "glutenvrij": "Kies een worst met glutenvrij op het etiket: sommige worsten bevatten paneermeel of tarwe-eiwit.",
 "lactosevrij": "Controleer het etiket van de worst; bak in olie."
@@ -303,14 +305,14 @@
 "naam": "Apfelstrudel",
 "soort": "Nagerecht",
 "beschrijving": "Appel met kaneel en rozijnen in dun deeg.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: 1 strudel van ca. 30 cm, in 5 stukken.",
 "ingredienten": [
-"appel",
-"kaneel",
-"rozijnen",
-"strudeldeeg",
-"boter",
-"suiker"
+"800 g zure appels",
+"1 tl kaneel",
+"50 g rozijnen",
+"300 g strudeldeeg (ca. 4 vellen)",
+"50 g boter",
+"60 g suiker"
 ],
 "glutenvrij": "Strudeldeeg is moeilijk glutenvrij. Maak een appelcrumble met glutenvrije bloemmix of glutenvrije haver.",
 "lactosevrij": "Gebruik plantaardige boter of olie."
@@ -325,14 +327,15 @@
 "naam": "Mercimek çorbası",
 "soort": "Voorgerecht",
 "beschrijving": "Soep van rode linzen met komijn en citroen.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: ca. 1,5 liter (5 kommen).",
 "ingredienten": [
-"rode linzen",
-"ui",
-"wortel",
-"komijn",
-"citroen",
-"olijfolie"
+"300 g rode linzen",
+"1 ui",
+"1 wortel",
+"2 tl komijn",
+"1 citroen",
+"3 el olijfolie",
+"1,2 liter water of bouillon"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer de bouillon.",
 "lactosevrij": "Van nature lactosevrij."
@@ -341,13 +344,13 @@
 "naam": "Köfte met yoghurtsaus",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gekruide gehaktballetjes met peterselie en komijn.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: ca. 20 balletjes met 300 g yoghurtsaus.",
 "ingredienten": [
-"gehakt",
-"ui",
-"peterselie",
-"komijn",
-"yoghurt"
+"600 g gehakt",
+"1 ui",
+"1 bosje peterselie",
+"2 tl komijn",
+"300 g yoghurt"
 ],
 "glutenvrij": "Laat paneermeel weg of gebruik glutenvrij paneermeel.",
 "lactosevrij": "Maak de saus met lactosevrije of plantaardige yoghurt."
@@ -356,12 +359,12 @@
 "naam": "Gepofte pompoen met walnoot",
 "soort": "Nagerecht",
 "beschrijving": "Zoete pompoen uit de oven met gehakte walnoten (kabak tatlısı).",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1 kg pompoen).",
 "ingredienten": [
-"pompoen",
-"suiker",
-"walnoten",
-"kaneel"
+"1 kg pompoen",
+"100 g suiker",
+"80 g walnoten",
+"1 tl kaneel"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij. Serveer zonder yoghurt of room, of met een plantaardige variant."
@@ -376,13 +379,13 @@
 "naam": "Hummus",
 "soort": "Voorgerecht",
 "beschrijving": "Pureed kikkererwten met tahin, citroen en knoflook.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: ca. 600 g hummus.",
 "ingredienten": [
-"kikkererwten",
-"tahin",
-"citroen",
-"knoflook",
-"olijfolie"
+"2 blikken kikkererwten (2 × 240 g uitgelekt)",
+"4 el tahin",
+"1 citroen",
+"2 tenen knoflook",
+"4 el olijfolie"
 ],
 "glutenvrij": "Van nature glutenvrij. Serveer met groentesticks of glutenvrij brood.",
 "lactosevrij": "Van nature lactosevrij."
@@ -391,14 +394,14 @@
 "naam": "Tabouleh",
 "soort": "Voorgerecht",
 "beschrijving": "Frisse salade van peterselie, tomaat, munt en citroen.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 800 g).",
 "ingredienten": [
-"peterselie",
-"tomaat",
-"munt",
-"bulgur",
-"citroen",
-"olijfolie"
+"150 g peterselie (ca. 3 bosjes)",
+"3 tomaten",
+"1 bosje munt",
+"60 g bulgur",
+"2 citroenen",
+"4 el olijfolie"
 ],
 "glutenvrij": "Bulgur bevat gluten: vervang door quinoa, gekookte rijst of bloemkoolrijst.",
 "lactosevrij": "Van nature lactosevrij."
@@ -407,12 +410,12 @@
 "naam": "Kafta-spiesjes",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gegrilde gehaktspiesjes met peterselie en ui.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 10 spiesjes (2 per persoon).",
 "ingredienten": [
-"gehakt",
-"peterselie",
-"ui",
-"kruidenmix (baharat of zeven kruiden)"
+"700 g gehakt",
+"1 bosje peterselie",
+"1 ui",
+"2 tl kruidenmix (baharat of zeven kruiden)"
 ],
 "glutenvrij": "Van nature glutenvrij, zonder paneermeel. Controleer de kruidenmix.",
 "lactosevrij": "Van nature lactosevrij."
@@ -427,14 +430,14 @@
 "naam": "Marokkaanse wortelsalade",
 "soort": "Voorgerecht",
 "beschrijving": "Gekookte wortel met komijn, kaneel, citroen en olijfolie.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 800 g).",
 "ingredienten": [
-"wortel",
-"komijn",
-"kaneel",
-"citroen",
-"knoflook",
-"olijfolie"
+"700 g wortel",
+"1 tl komijn",
+"1/2 tl kaneel",
+"1 citroen",
+"2 tenen knoflook",
+"3 el olijfolie"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij."
@@ -443,15 +446,15 @@
 "naam": "Kip-tajine met citroen en olijven",
 "soort": "Hoofdgerecht",
 "beschrijving": "Langzaam gestoofde kip met ui, kurkuma, citroen en olijven.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,5 kg).",
 "ingredienten": [
-"kip",
-"ui",
-"kurkuma",
-"gember",
-"ingelegde citroen of citroen",
-"olijven",
-"koriander"
+"1,2 kg kip",
+"2 uien",
+"1 tl kurkuma",
+"1 tl gember",
+"1 citroen (ingelegd of vers)",
+"100 g olijven",
+"1 bosje koriander"
 ],
 "glutenvrij": "Van nature glutenvrij. Serveer met rijst of glutenvrije couscous van maïs of rijst, niet met gewone couscous.",
 "lactosevrij": "Van nature lactosevrij."
@@ -460,12 +463,12 @@
 "naam": "Sinaasappel met kaneel",
 "soort": "Nagerecht",
 "beschrijving": "Plakjes sinaasappel met kaneel, dadels en munt.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties (1 sinaasappel per persoon).",
 "ingredienten": [
-"sinaasappel",
-"kaneel",
-"dadels",
-"munt"
+"5 sinaasappels",
+"1 tl kaneel",
+"60 g dadels",
+"1 handje munt"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij."
@@ -480,15 +483,15 @@
 "naam": "Dal tadka",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gele of rode linzen met komijn, kurkuma en gebakken uien en knoflook.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,2 liter).",
 "ingredienten": [
-"linzen",
-"ui",
-"tomaat",
-"knoflook",
-"komijn",
-"kurkuma",
-"ghee"
+"300 g linzen",
+"2 uien",
+"2 tomaten",
+"3 tenen knoflook",
+"2 tl komijn",
+"1 tl kurkuma",
+"3 el ghee"
 ],
 "glutenvrij": "Van nature glutenvrij. Hing (asafoetida) is vaak gemengd met tarwemeel: kies een glutenvrije variant of laat weg.",
 "lactosevrij": "Gebruik olie in plaats van ghee."
@@ -497,15 +500,15 @@
 "naam": "Kip tikka masala",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gemarineerde kip in een romige tomatensaus.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,5 kg).",
 "ingredienten": [
-"kip",
-"yoghurt",
-"tomaat",
-"room",
-"garam masala",
-"gember",
-"knoflook"
+"800 g kip",
+"200 g yoghurt",
+"400 g tomatenblokjes (1 blik)",
+"150 ml room",
+"2 tl garam masala",
+"1 el geraspte gember",
+"3 tenen knoflook"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer kant-en-klare kruidenmixen.",
 "lactosevrij": "Gebruik kokosmelk of kokosroom en plantaardige of lactosevrije yoghurt voor de marinade."
@@ -514,12 +517,13 @@
 "naam": "Mango lassi",
 "soort": "Drankje / nagerecht",
 "beschrijving": "Koude, zoete yoghurtdrank met mango en kardemom.",
-"hoeveelheid": "Voor 5 personen: ca. 1,5 liter (5 glazen van 300 ml).",
+"hoeveelheid": "Voor 5 personen: ca. 1,5 liter (5 glazen).",
 "ingredienten": [
-"mango",
-"yoghurt",
-"kardemom",
-"suiker of honing"
+"600 g mango (vers of diepvries)",
+"500 g yoghurt",
+"1/2 tl kardemom",
+"2 el honing of suiker",
+"250 ml water of melk"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Gebruik lactosevrije of kokosyoghurt."
@@ -534,15 +538,15 @@
 "naam": "Tom kha kai",
 "soort": "Voorgerecht",
 "beschrijving": "Kokossoep met kip, citroengras, gember en limoen.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: ca. 1,5 liter (5 kommen).",
 "ingredienten": [
-"kokosmelk",
-"kip",
-"citroengras",
-"gember",
-"limoen",
-"champignons",
-"vissaus"
+"800 ml kokosmelk (2 blikken)",
+"400 g kipfilet",
+"2 stengels citroengras",
+"3 cm gember",
+"2 limoenen",
+"250 g champignons",
+"2 el vissaus"
 ],
 "glutenvrij": "Controleer bouillon en currypasta op gluten.",
 "lactosevrij": "Van nature lactosevrij."
@@ -551,15 +555,15 @@
 "naam": "Groene curry met kip",
 "soort": "Hoofdgerecht",
 "beschrijving": "Curry met groene currypasta, kokosmelk, aubergine en bamboe.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,5 kg met rijst).",
 "ingredienten": [
-"groene currypasta",
-"kokosmelk",
-"kip",
-"aubergine",
-"bamboescheuten",
-"basilicum",
-"rijst"
+"3 el groene currypasta",
+"400 ml kokosmelk",
+"600 g kip",
+"1 aubergine",
+"200 g bamboescheuten (1 blik)",
+"1 bosje basilicum",
+"300 g rijst (ongekookt)"
 ],
 "glutenvrij": "Controleer de currypasta en vissaus op gluten (soms met soja of tarwe).",
 "lactosevrij": "Van nature lactosevrij."
@@ -568,13 +572,13 @@
 "naam": "Mango met kleefrijst",
 "soort": "Nagerecht",
 "beschrijving": "Zoete kleefrijst met kokosmelk en verse mango.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties.",
 "ingredienten": [
-"kleefrijst",
-"kokosmelk",
-"suiker",
-"zout",
-"mango"
+"300 g kleefrijst",
+"400 ml kokosmelk",
+"3 el suiker",
+"1/2 tl zout",
+"2 mango's"
 ],
 "glutenvrij": "Van nature glutenvrij ('glutinous' rijst bevat geen gluten).",
 "lactosevrij": "Van nature lactosevrij."
@@ -589,13 +593,13 @@
 "naam": "Misosoep",
 "soort": "Voorgerecht",
 "beschrijving": "Soep met dashi, miso, tofu en zeewier.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: ca. 1,25 liter (5 kommen).",
 "ingredienten": [
-"dashi",
-"miso",
-"tofu",
-"wakame",
-"lente-ui"
+"1,2 liter dashi (water met 1 el dashipoeder)",
+"4 el miso",
+"200 g tofu",
+"1 el gedroogd wakame",
+"2 lente-uitjes"
 ],
 "glutenvrij": "Veel miso bevat gerst. Kies miso met glutenvrij op het etiket en controleer de dashi.",
 "lactosevrij": "Van nature lactosevrij."
@@ -604,14 +608,14 @@
 "naam": "Sushi of maki met zalm en komkommer",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gekruide sushirijst met nori, zalm of komkommer.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: ca. 30 stukjes (6 per persoon).",
 "ingredienten": [
-"sushirijst",
-"rijstazijn",
-"nori",
-"zalm",
-"komkommer",
-"wasabi"
+"400 g sushirijst",
+"5 el rijstazijn",
+"5 vellen nori",
+"200 g zalm (sushikwaliteit)",
+"1 komkommer",
+"1 tl wasabi"
 ],
 "glutenvrij": "Gebruik tamari (glutenvrij) in plaats van gewone sojasaus; die bevat tarwe. Controleer de azijn en wasabipasta.",
 "lactosevrij": "Van nature lactosevrij."
@@ -620,13 +624,13 @@
 "naam": "Yakitori",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gegrilde kipspiesjes met een glazuur van soja en mirin.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 15 spiesjes (3 per persoon).",
 "ingredienten": [
-"kippendij",
-"sojasaus",
-"mirin",
-"suiker",
-"lente-ui"
+"800 g kippendij",
+"5 el sojasaus",
+"5 el mirin",
+"2 el suiker",
+"3 lente-uitjes"
 ],
 "glutenvrij": "Gebruik tamari en controleer de mirin op het etiket.",
 "lactosevrij": "Van nature lactosevrij."
@@ -641,14 +645,14 @@
 "naam": "Tomaat-eiroerbak",
 "soort": "Hoofdgerecht",
 "beschrijving": "Zachte roerei met zoete tomaat en lente-ui (fanqie chao dan).",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1 kg).",
 "ingredienten": [
-"eieren",
-"tomaat",
-"lente-ui",
-"suiker",
-"zout",
-"olie"
+"8 eieren",
+"600 g tomaat",
+"3 lente-uitjes",
+"1 el suiker",
+"1/2 tl zout",
+"3 el olie"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij."
@@ -657,14 +661,14 @@
 "naam": "Kip met cashewnoten",
 "soort": "Hoofdgerecht",
 "beschrijving": "Roergebakken kip met paprika en cashewnoten.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,2 kg).",
 "ingredienten": [
-"kip",
-"cashewnoten",
-"paprika",
-"knoflook",
-"sojasaus",
-"maizena"
+"700 g kip",
+"150 g cashewnoten",
+"2 paprika's",
+"3 tenen knoflook",
+"4 el sojasaus",
+"2 el maizena"
 ],
 "glutenvrij": "Gebruik tamari; oester- en hoisinsaus bevatten vaak gluten.",
 "lactosevrij": "Van nature lactosevrij."
@@ -673,13 +677,13 @@
 "naam": "Gebakken rijst met ei",
 "soort": "Bijgerecht",
 "beschrijving": "Gebakken rijst met ei, doperwten en lente-ui.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 120 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,2 kg).",
 "ingredienten": [
-"gekookte rijst",
-"eieren",
-"doperwten",
-"lente-ui",
-"sojasaus"
+"1 kg gekookte rijst (ca. 350 g ongekookt)",
+"4 eieren",
+"150 g doperwten",
+"4 lente-uitjes",
+"4 el sojasaus"
 ],
 "glutenvrij": "Gebruik tamari in plaats van gewone sojasaus.",
 "lactosevrij": "Van nature lactosevrij."
@@ -694,15 +698,15 @@
 "naam": "Gỏi cuốn (rijstpapierrolletjes)",
 "soort": "Voorgerecht",
 "beschrijving": "Verse rolletjes met garnaal, rijstnoedels en kruiden, met pindasaus.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: 15 rolletjes (3 per persoon).",
 "ingredienten": [
-"rijstpapier",
-"garnalen",
-"rijstvermicelli",
-"sla",
-"munt",
-"pindakaas",
-"limoen"
+"15 vellen rijstpapier",
+"300 g garnalen",
+"100 g rijstvermicelli",
+"100 g sla",
+"1 bosje munt",
+"4 el pindakaas (voor de saus)",
+"2 limoenen"
 ],
 "glutenvrij": "Rijstpapier is glutenvrij. Maak de pindasaus met pindakaas en tamari, niet met hoisinsaus.",
 "lactosevrij": "Van nature lactosevrij."
@@ -711,16 +715,16 @@
 "naam": "Phở bò",
 "soort": "Hoofdgerecht",
 "beschrijving": "Rundvleessoep met rijstnoedels, steranijs, kaneel en verse kruiden.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 kommen (ca. 2 liter).",
 "ingredienten": [
-"runderbouillon",
-"rijstnoedels",
-"rundvlees",
-"ui",
-"steranijs",
-"kaneel",
-"vissaus",
-"limoen"
+"1,5 liter runderbouillon",
+"250 g rijstnoedels",
+"400 g rundvlees (dun gesneden)",
+"1 ui",
+"2 steranijs",
+"1 kaneelstokje",
+"3 el vissaus",
+"2 limoenen"
 ],
 "glutenvrij": "Meestal glutenvrij. Controleer vissaus, bouillon en eventuele hoisin of sojasaus.",
 "lactosevrij": "Van nature lactosevrij."
@@ -729,13 +733,13 @@
 "naam": "Chè chuối",
 "soort": "Nagerecht",
 "beschrijving": "Warme banaan in kokosmelk met tapiocaparels.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 800 g).",
 "ingredienten": [
-"banaan",
-"kokosmelk",
-"tapiocaparels",
-"suiker",
-"sesamzaad"
+"5 bananen",
+"400 ml kokosmelk",
+"60 g tapiocaparels",
+"4 el suiker",
+"2 el sesamzaad"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij."
@@ -750,15 +754,15 @@
 "naam": "Gado-gado",
 "soort": "Voorgerecht",
 "beschrijving": "Groenten, ei en tofu met pindasaus.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,5 kg).",
 "ingredienten": [
-"sperziebonen",
-"kool",
-"aardappel",
-"ei",
-"tofu",
-"pindakaas",
-"ketjap manis"
+"300 g sperziebonen",
+"300 g kool",
+"500 g aardappel",
+"5 eieren",
+"250 g tofu",
+"150 g pindakaas",
+"3 el ketjap manis"
 ],
 "glutenvrij": "Ketjap manis bevat vaak tarwe: kies een glutenvrije variant of gebruik tamari met wat suiker.",
 "lactosevrij": "Van nature lactosevrij."
@@ -767,15 +771,15 @@
 "naam": "Nasi goreng",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gebakken rijst met kip, ei, knoflook, sambal en ketjap.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,5 kg).",
 "ingredienten": [
-"rijst",
-"kip",
-"ei",
-"knoflook",
-"ui",
-"ketjap manis",
-"sambal"
+"1 kg gekookte rijst (ca. 350 g ongekookt)",
+"500 g kip",
+"4 eieren",
+"4 tenen knoflook",
+"2 uien",
+"4 el ketjap manis",
+"1 el sambal"
 ],
 "glutenvrij": "Gebruik glutenvrije ketjap of tamari met suiker; controleer de sambal.",
 "lactosevrij": "Van nature lactosevrij."
@@ -784,13 +788,14 @@
 "naam": "Pisang goreng",
 "soort": "Nagerecht",
 "beschrijving": "Gefrituurde banaan in knapperig beslag.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: 15 stuks (3 per persoon).",
 "ingredienten": [
-"banaan",
-"bloem",
-"water",
-"suiker",
-"zout"
+"5 stevige bananen",
+"150 g bloem",
+"200 ml water",
+"2 el suiker",
+"1/2 tl zout",
+"ca. 1 liter frituurolie"
 ],
 "glutenvrij": "Maak het beslag met rijstmeel, maïzena of een glutenvrije bloemmix. Frituur in schone olie.",
 "lactosevrij": "Van nature lactosevrij."
@@ -805,14 +810,14 @@
 "naam": "Guacamole met tortillachips",
 "soort": "Voorgerecht",
 "beschrijving": "Avocado met limoen, koriander, ui en tomaat.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: ca. 800 g guacamole met 250 g chips.",
 "ingredienten": [
-"avocado",
-"limoen",
-"koriander",
-"ui",
-"tomaat",
-"tortillachips"
+"5 avocado's",
+"2 limoenen",
+"1 bosje koriander",
+"1 kleine rode ui",
+"2 tomaten",
+"250 g tortillachips"
 ],
 "glutenvrij": "Kies chips van 100% maïs.",
 "lactosevrij": "Van nature lactosevrij."
@@ -821,14 +826,14 @@
 "naam": "Tacos met kip of rundvlees",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gekruid vlees in een tortilla met salsa, sla en limoen.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 15 tacos (3 per persoon).",
 "ingredienten": [
-"maïstortilla's",
-"kip of rundvlees",
-"salsa",
-"sla",
-"limoen",
-"komijn"
+"15 maïstortilla's",
+"700 g kip of rundvlees",
+"300 g salsa",
+"1 krop sla",
+"2 limoenen",
+"2 tl komijn"
 ],
 "glutenvrij": "Kies tortilla's van 100% maïs; veel tortilla's bevatten tarwe.",
 "lactosevrij": "Laat kaas en zure room weg of gebruik een plantaardige variant."
@@ -837,14 +842,14 @@
 "naam": "Huevos rancheros",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gebakken eieren op een tortilla met tomatensaus en bonen.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (2 eieren per persoon).",
 "ingredienten": [
-"eieren",
-"maïstortilla",
-"tomaat",
-"ui",
-"zwarte bonen",
-"chili"
+"10 eieren",
+"5 maïstortilla's",
+"500 g tomaat (gepeld, 1 blik)",
+"1 ui",
+"240 g zwarte bonen (1 blik)",
+"1 rode peper"
 ],
 "glutenvrij": "Kies een tortilla van 100% maïs.",
 "lactosevrij": "Van nature lactosevrij zonder kaas."
@@ -859,14 +864,14 @@
 "naam": "Hamburger met zoete aardappelfriet",
 "soort": "Hoofdgerecht",
 "beschrijving": "Hamburger met sla, tomaat en saus, met friet van zoete aardappel.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 hamburgers (ca. 150 g gehakt) met 1 kg friet.",
 "ingredienten": [
-"rundergehakt",
-"broodje",
-"sla",
-"tomaat",
-"zoete aardappel",
-"kaas"
+"750 g rundergehakt",
+"5 broodjes",
+"1 krop sla",
+"2 tomaten",
+"1 kg zoete aardappel",
+"5 plakjes kaas (ca. 100 g)"
 ],
 "glutenvrij": "Gebruik een glutenvrij broodje of serveer in sla. Maak het gehakt zonder paneermeel.",
 "lactosevrij": "Laat de kaas weg of gebruik plantaardige kaas."
@@ -875,13 +880,13 @@
 "naam": "Mac and cheese",
 "soort": "Hoofdgerecht",
 "beschrijving": "Macaroni in een kaassaus, gebakken tot een korstje.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,5 kg).",
 "ingredienten": [
-"macaroni",
-"cheddar",
-"melk",
-"boter",
-"bloem"
+"500 g macaroni",
+"300 g cheddar",
+"700 ml melk",
+"50 g boter",
+"50 g bloem"
 ],
 "glutenvrij": "Gebruik glutenvrije macaroni (maïs of rijst) en bind de saus met maïzena.",
 "lactosevrij": "Gebruik plantaardige melk en boter en een plantaardige kaas; lactosevrije kaas kan ook."
@@ -890,13 +895,13 @@
 "naam": "Brownies",
 "soort": "Nagerecht",
 "beschrijving": "Chocoladebrownies met een zachte kern.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: ca. 15 stukjes uit een bakvorm van 20 × 20 cm.",
 "ingredienten": [
-"pure chocolade",
-"boter",
-"eieren",
-"suiker",
-"bloem"
+"200 g pure chocolade",
+"150 g boter",
+"3 eieren",
+"200 g suiker",
+"80 g bloem"
 ],
 "glutenvrij": "Gebruik amandelmeel of een glutenvrije bloemmix.",
 "lactosevrij": "Gebruik plantaardige boter of olie en melkvrije pure chocolade."
@@ -911,13 +916,13 @@
 "naam": "Pão de queijo",
 "soort": "Hapje",
 "beschrijving": "Zachte kaasbroodjes van tapiocazetmeel.",
-"hoeveelheid": "Voor 5 personen: ca. 15 stuks (3 per persoon).",
+"hoeveelheid": "Voor 5 personen: ca. 20 broodjes (4 per persoon).",
 "ingredienten": [
-"tapiocazetmeel (polvilho)",
-"kaas",
-"ei",
-"melk",
-"olie"
+"300 g tapiocazetmeel (polvilho)",
+"120 g geraspte kaas",
+"2 eieren",
+"150 ml melk",
+"75 ml olie"
 ],
 "glutenvrij": "Van nature glutenvrij, want het is gemaakt van cassavezetmeel. Zetmeel is te koop in toko's.",
 "lactosevrij": "Gebruik lactosevrije melk en lactosevrije of lang gerijpte kaas."
@@ -926,15 +931,15 @@
 "naam": "Moqueca",
 "soort": "Hoofdgerecht",
 "beschrijving": "Viscurry met kokosmelk, tomaat, paprika en koriander.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,6 kg).",
 "ingredienten": [
-"witvis",
-"kokosmelk",
-"tomaat",
-"paprika",
-"ui",
-"koriander",
-"limoen"
+"800 g witvis",
+"400 ml kokosmelk",
+"500 g tomaat",
+"2 paprika's",
+"1 ui",
+"1 bosje koriander",
+"2 limoenen"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij."
@@ -943,12 +948,12 @@
 "naam": "Brigadeiros",
 "soort": "Nagerecht",
 "beschrijving": "Chocoladebolletjes van gecondenseerde melk en cacao.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: ca. 25 stuks (5 per persoon).",
 "ingredienten": [
-"gecondenseerde melk",
-"cacao",
-"boter",
-"chocoladehagel"
+"1 blik gecondenseerde melk (ca. 400 g)",
+"3 el cacao",
+"1 el boter",
+"100 g chocoladehagel"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer de chocoladehagel.",
 "lactosevrij": "Gebruik gecondenseerde kokosmelk en plantaardige boter."
@@ -963,14 +968,14 @@
 "naam": "Köttbullar",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gehaktballetjes met aardappelpuree, jus en rode bessen of cranberry's.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: ca. 30 balletjes met 1 kg puree.",
 "ingredienten": [
-"gehakt",
-"ui",
-"paneermeel",
-"melk",
-"aardappel",
-"cranberrycompote"
+"700 g gehakt",
+"1 ui",
+"60 g paneermeel",
+"100 ml melk",
+"1 kg aardappel",
+"150 g cranberrycompote"
 ],
 "glutenvrij": "Gebruik glutenvrij paneermeel of glutenvrije havermout.",
 "lactosevrij": "Gebruik plantaardige melk en room, ook voor de puree."
@@ -979,14 +984,14 @@
 "naam": "Zalm met dille-mosterdsaus",
 "soort": "Hoofdgerecht",
 "beschrijving": "Zalm uit de oven met frisse dillesaus.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 moten zalm (ca. 160 g per persoon).",
 "ingredienten": [
-"zalm",
-"dille",
-"mosterd",
-"citroen",
-"suiker",
-"olie"
+"800 g zalm (5 moten)",
+"1 bosje dille",
+"2 el mosterd",
+"1 citroen",
+"1 tl suiker",
+"2 el olie"
 ],
 "glutenvrij": "Controleer de mosterd op gluten.",
 "lactosevrij": "Maak de saus op basis van olie en mosterd, zonder room."
@@ -995,13 +1000,13 @@
 "naam": "Kladdkaka",
 "soort": "Nagerecht",
 "beschrijving": "Kleverige chocoladetaart.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: 1 taart van 20 cm, in 8 stukken (ruim 5 porties).",
 "ingredienten": [
-"boter",
-"suiker",
-"eieren",
-"cacao",
-"bloem"
+"150 g boter",
+"200 g suiker",
+"2 eieren",
+"40 g cacao",
+"70 g bloem"
 ],
 "glutenvrij": "Gebruik een glutenvrije bloemmix; er zit maar weinig bloem in.",
 "lactosevrij": "Gebruik plantaardige boter of olie."
@@ -1016,13 +1021,14 @@
 "naam": "Fish and chips",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gebakken vis in beslag met dikke frieten en erwtenpuree.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 160 g vis per persoon).",
 "ingredienten": [
-"witvis",
-"bloem",
-"bruiswater of bier",
-"aardappel",
-"doperwten"
+"800 g witvis (5 moten)",
+"200 g bloem",
+"250 ml bruiswater of bier",
+"1,2 kg aardappel",
+"250 g doperwten (voor erwtenpuree)",
+"ca. 1,5 liter frituurolie"
 ],
 "glutenvrij": "Maak het beslag met glutenvrije bloem en bruiswater; bier bevat gluten. Frituur niet in olie waarin gluten is gebakken.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1031,15 +1037,15 @@
 "naam": "Shepherd's pie",
 "soort": "Hoofdgerecht",
 "beschrijving": "Lamsgehakt met groenten onder een laag aardappelpuree.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,8 kg).",
 "ingredienten": [
-"lamsgehakt",
-"ui",
-"wortel",
-"doperwten",
-"bouillon",
-"aardappel",
-"worcestersaus"
+"700 g lamsgehakt",
+"2 uien",
+"2 wortels",
+"150 g doperwten",
+"300 ml bouillon",
+"1 kg aardappel",
+"2 el worcestersaus"
 ],
 "glutenvrij": "Bind met maïzena in plaats van bloem. Controleer de worcestersaus en bouillon.",
 "lactosevrij": "Maak de puree met olijfolie en plantaardige drank."
@@ -1048,14 +1054,14 @@
 "naam": "Scones met jam",
 "soort": "Nagerecht",
 "beschrijving": "Luchtige broodjes met jam en room (clotted cream).",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: ca. 10 scones (2 per persoon).",
 "ingredienten": [
-"bloem",
-"boter",
-"melk",
-"bakpoeder",
-"jam",
-"room"
+"400 g bloem",
+"100 g boter",
+"200 ml melk",
+"4 tl bakpoeder",
+"150 g jam",
+"150 ml room"
 ],
 "glutenvrij": "Gebruik een glutenvrije bloemmix.",
 "lactosevrij": "Gebruik plantaardige boter en melk en serveer met kokosyoghurt in plaats van room."
@@ -1070,15 +1076,15 @@
 "naam": "Chakalaka met pap",
 "soort": "Bijgerecht",
 "beschrijving": "Pittige groentestoof met bonen, met zachte maïspap.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 120 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties.",
 "ingredienten": [
-"paprika",
-"wortel",
-"ui",
-"tomaat",
-"bonen",
-"kerriepoeder",
-"maïsmeel"
+"2 paprika's",
+"3 wortels",
+"1 ui",
+"400 g tomatenblokjes (1 blik)",
+"400 g bonen (1 blik)",
+"2 el kerriepoeder",
+"250 g maïsmeel (voor de pap)"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer de kerriepoeder en de bonen uit blik op gluten.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1087,15 +1093,15 @@
 "naam": "Bobotie",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gekruid gehakt met abrikozenjam, bedekt met een laagje ei en melk.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,2 kg).",
 "ingredienten": [
-"rundergehakt",
-"ui",
-"kerriepoeder",
-"abrikozenjam",
-"brood",
-"ei",
-"melk"
+"700 g rundergehakt",
+"2 uien",
+"2 el kerriepoeder",
+"4 el abrikozenjam",
+"2 sneetjes brood",
+"2 eieren",
+"250 ml melk"
 ],
 "glutenvrij": "Het brood in het gehakt bevat gluten: gebruik glutenvrij brood of laat het weg.",
 "lactosevrij": "Gebruik lactosevrije of plantaardige melk voor het eilaagje."
@@ -1104,15 +1110,16 @@
 "naam": "Malva-pudding",
 "soort": "Nagerecht",
 "beschrijving": "Warme, kleverige abrikozenpudding met een zoete roomsaus.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: 1 ovenschaal van ca. 1,5 liter (5 ruime porties).",
 "ingredienten": [
-"bloem",
-"suiker",
-"ei",
-"abrikozenjam",
-"melk",
-"room",
-"boter"
+"150 g bloem",
+"200 g suiker (100 g voor het beslag, 100 g voor de saus)",
+"2 eieren",
+"2 el abrikozenjam",
+"200 ml melk",
+"200 ml room (voor de saus)",
+"75 g boter (25 g in het beslag, 50 g voor de saus)",
+"1 tl bakpoeder"
 ],
 "glutenvrij": "Gebruik een glutenvrije bloemmix.",
 "lactosevrij": "Gebruik plantaardige boter, melk en room (of kokosroom)."
@@ -1127,13 +1134,13 @@
 "naam": "Baba ganoush",
 "soort": "Voorgerecht",
 "beschrijving": "Gegrilde aubergine met tahin, citroen en knoflook.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: ca. 600 g dip.",
 "ingredienten": [
-"aubergine",
-"tahin",
-"citroen",
-"knoflook",
-"olijfolie"
+"3 aubergines (ca. 900 g)",
+"3 el tahin",
+"1 citroen",
+"2 tenen knoflook",
+"3 el olijfolie"
 ],
 "glutenvrij": "Van nature glutenvrij. Serveer met groentesticks of glutenvrij brood.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1142,14 +1149,14 @@
 "naam": "Ful medames",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gestoofde tuinbonen met olijfolie, citroen en komijn.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1 kg).",
 "ingredienten": [
-"tuinbonen (blik)",
-"knoflook",
-"komijn",
-"citroen",
-"olijfolie",
-"peterselie"
+"2 blikken tuinbonen (2 × 400 g)",
+"3 tenen knoflook",
+"2 tl komijn",
+"2 citroenen",
+"4 el olijfolie",
+"1 bosje peterselie"
 ],
 "glutenvrij": "Van nature glutenvrij. Serveer met glutenvrij brood of rijst.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1158,15 +1165,15 @@
 "naam": "Koshari",
 "soort": "Hoofdgerecht",
 "beschrijving": "Laagjes rijst, linzen, pasta en kikkererwten met tomatensaus en gebakken ui.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,8 kg).",
 "ingredienten": [
-"rijst",
-"bruine linzen",
-"macaroni",
-"kikkererwten",
-"tomaat",
-"ui",
-"komijn"
+"250 g rijst",
+"200 g bruine linzen",
+"250 g macaroni",
+"240 g kikkererwten (1 blik)",
+"800 g tomatenblokjes (2 blikken)",
+"3 uien",
+"2 tl komijn"
 ],
 "glutenvrij": "Gebruik glutenvrije macaroni en bak de ui zonder bloem.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1181,15 +1188,15 @@
 "naam": "Jollof rice",
 "soort": "Hoofdgerecht",
 "beschrijving": "Rijst gekookt in een saus van tomaat, paprika en ui.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,5 kg).",
 "ingredienten": [
-"rijst",
-"tomaat",
-"rode paprika",
-"ui",
-"tomatenpuree",
-"tijm",
-"kerrie"
+"400 g rijst",
+"800 g tomatenblokjes (2 blikken)",
+"3 rode paprika's",
+"2 uien",
+"3 el tomatenpuree",
+"2 tl tijm",
+"2 tl kerrie"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer de bouillon en kruidenmix.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1198,14 +1205,14 @@
 "naam": "Suya-spiesjes",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gegrilde rundvleesspiesjes met een pittige pindakruidenmix.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 15 spiesjes (3 per persoon).",
 "ingredienten": [
-"rundvlees",
-"pinda's of pindakaas",
-"paprikapoeder",
-"cayennepeper",
-"gember",
-"knoflookpoeder"
+"800 g rundvlees",
+"100 g pinda's of pindakaas",
+"2 el paprikapoeder",
+"1 tl cayennepeper",
+"1 el gemberpoeder",
+"1 tl knoflookpoeder"
 ],
 "glutenvrij": "Van nature glutenvrij. Maak de kruidenmix zelf; kant-en-klare mixen bevatten soms gluten.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1214,11 +1221,11 @@
 "naam": "Gebakken plantain (dodo)",
 "soort": "Bijgerecht",
 "beschrijving": "Gebakken bakbanaan, zoet en knapperig.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 120 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties (1 plantain per persoon).",
 "ingredienten": [
-"plantain (bakbanaan)",
-"olie",
-"zout"
+"5 plantains (bakbananen)",
+"150 ml olie",
+"1/2 tl zout"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1233,14 +1240,14 @@
 "naam": "Misir wot",
 "soort": "Hoofdgerecht",
 "beschrijving": "Pittige stoof van rode linzen met berbere-kruiden.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,2 kg).",
 "ingredienten": [
-"rode linzen",
-"ui",
-"knoflook",
-"gember",
-"berbere (of paprikapoeder met cayenne en komijn)",
-"tomatenpuree"
+"400 g rode linzen",
+"2 uien",
+"4 tenen knoflook",
+"2 el geraspte gember",
+"3 el berbere (of paprikapoeder met cayenne en komijn)",
+"3 el tomatenpuree"
 ],
 "glutenvrij": "Van nature glutenvrij. Injera bevat vaak tarwe; kies 100% teff of serveer met rijst.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1249,15 +1256,15 @@
 "naam": "Atkilt wot",
 "soort": "Bijgerecht",
 "beschrijving": "Milde stoof van wortel, kool en aardappel met kurkuma.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 120 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,3 kg).",
 "ingredienten": [
-"wortel",
-"kool",
-"aardappel",
-"ui",
-"knoflook",
-"kurkuma",
-"gember"
+"500 g wortel",
+"500 g kool",
+"500 g aardappel",
+"2 uien",
+"3 tenen knoflook",
+"1 tl kurkuma",
+"1 el geraspte gember"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1266,14 +1273,14 @@
 "naam": "Doro wot",
 "soort": "Hoofdgerecht",
 "beschrijving": "Pittige kipstoof met hardgekookt ei.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,8 kg met ei).",
 "ingredienten": [
-"kip",
-"ui",
-"berbere (of paprikapoeder met cayenne en komijn)",
-"knoflook",
-"gember",
-"ei"
+"1,2 kg kip",
+"4 uien",
+"3 el berbere (of paprikapoeder met cayenne en komijn)",
+"4 tenen knoflook",
+"1 el geraspte gember",
+"5 eieren"
 ],
 "glutenvrij": "Van nature glutenvrij. Serveer met rijst of 100% teff-injera.",
 "lactosevrij": "Maak met olie in plaats van boter (kibbeh)."
@@ -1288,16 +1295,16 @@
 "naam": "Thieboudienne",
 "soort": "Hoofdgerecht",
 "beschrijving": "Rijst met vis in een tomatensaus, met wortel, kool en aubergine.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 2 kg).",
 "ingredienten": [
-"witvis",
-"rijst",
-"tomaat",
-"wortel",
-"kool",
-"aubergine",
-"ui",
-"peterselie"
+"800 g witvis",
+"400 g rijst",
+"400 g tomaat",
+"3 wortels",
+"300 g kool",
+"1 aubergine",
+"2 uien",
+"1 bosje peterselie"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer de bouillon.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1306,14 +1313,14 @@
 "naam": "Poulet yassa",
 "soort": "Hoofdgerecht",
 "beschrijving": "Kip gemarineerd in veel ui, citroen en mosterd.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,5 kg).",
 "ingredienten": [
-"kip",
-"ui",
-"citroen",
-"mosterd",
-"knoflook",
-"olijfolie"
+"1,2 kg kip",
+"1 kg uien",
+"3 citroenen",
+"3 el mosterd",
+"4 tenen knoflook",
+"4 el olijfolie"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer de mosterd op gluten.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1322,12 +1329,12 @@
 "naam": "Bissap",
 "soort": "Drankje",
 "beschrijving": "Koude drank van hibiscusbloemen met suiker en munt.",
-"hoeveelheid": "Voor 5 personen: ca. 1,5 liter (5 glazen van 300 ml).",
+"hoeveelheid": "Voor 5 personen: ca. 1,5 liter (5 glazen).",
 "ingredienten": [
-"gedroogde hibiscus",
-"suiker",
-"munt",
-"water"
+"50 g gedroogde hibiscus",
+"100 g suiker",
+"1 handje munt",
+"1,5 liter water"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1342,14 +1349,14 @@
 "naam": "Bigos",
 "soort": "Hoofdgerecht",
 "beschrijving": "Stoof van zuurkool, kool en vlees, langzaam gestoofd.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,8 kg).",
 "ingredienten": [
-"zuurkool",
-"kool",
-"worst of varkensvlees",
-"ui",
-"champignons",
-"laurier"
+"800 g zuurkool",
+"500 g kool",
+"400 g worst of varkensvlees",
+"2 uien",
+"200 g champignons",
+"3 laurierblaadjes"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer de worst op het etiket.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1358,13 +1365,14 @@
 "naam": "Placki ziemniaczane",
 "soort": "Hapje",
 "beschrijving": "Knapperige aardappelkoekjes.",
-"hoeveelheid": "Voor 5 personen: ca. 15 stuks (3 per persoon).",
+"hoeveelheid": "Voor 5 personen: ca. 15 koekjes (3 per persoon).",
 "ingredienten": [
-"aardappel",
-"ui",
-"ei",
-"bloem",
-"zout"
+"1 kg aardappel",
+"1 ui",
+"2 eieren",
+"4 el bloem",
+"1 tl zout",
+"ca. 150 ml olie om te bakken"
 ],
 "glutenvrij": "Vervang de bloem door maïzena of aardappelzetmeel.",
 "lactosevrij": "Van nature lactosevrij. Serveer zonder zure room, of met een plantaardige variant."
@@ -1373,13 +1381,14 @@
 "naam": "Pierogi ruskie",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gevulde deegtasjes met aardappel en kaas.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: ca. 30 stuks (6 per persoon).",
 "ingredienten": [
-"bloem",
-"ei",
-"aardappel",
-"kwark of verse kaas",
-"ui"
+"400 g bloem",
+"1 ei",
+"200 ml warm water (voor het deeg)",
+"500 g aardappel",
+"250 g kwark of verse kaas",
+"1 ui"
 ],
 "glutenvrij": "Maak het deeg met een glutenvrije bloemmix.",
 "lactosevrij": "Gebruik lactosevrije kwark of plantaardige roomkaas in de vulling en bak in olie."
@@ -1394,14 +1403,14 @@
 "naam": "Bramboračka",
 "soort": "Voorgerecht",
 "beschrijving": "Aardappelsoep met paddenstoelen en kruiden.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: ca. 1,5 liter (5 kommen).",
 "ingredienten": [
-"aardappel",
-"wortel",
-"paddenstoelen",
-"bouillon",
-"knoflook",
-"majoraan"
+"800 g aardappel",
+"2 wortels",
+"200 g paddenstoelen",
+"1,2 liter bouillon",
+"3 tenen knoflook",
+"2 tl majoraan"
 ],
 "glutenvrij": "Bind niet met bloem en controleer de bouillon.",
 "lactosevrij": "Bak de groenten in olie in plaats van boter."
@@ -1410,13 +1419,13 @@
 "naam": "Kuřecí řízek",
 "soort": "Hoofdgerecht",
 "beschrijving": "Gepaneerde kipschnitzel met aardappelsalade.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 schnitzels met 1 kg aardappelsalade.",
 "ingredienten": [
-"kipfilet",
-"ei",
-"paneermeel",
-"bloem",
-"aardappel"
+"750 g kipfilet (5 platgeslagen stukken)",
+"2 eieren",
+"100 g paneermeel",
+"60 g bloem",
+"1 kg aardappel"
 ],
 "glutenvrij": "Gebruik glutenvrij paneermeel en glutenvrije bloem.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1425,13 +1434,13 @@
 "naam": "Palačinky",
 "soort": "Nagerecht",
 "beschrijving": "Dunne pannenkoeken met jam of fruit.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: ca. 10 pannenkoeken (2 per persoon).",
 "ingredienten": [
-"bloem",
-"melk",
-"ei",
-"jam",
-"suiker"
+"250 g bloem",
+"500 ml melk",
+"3 eieren",
+"150 g jam",
+"2 el suiker"
 ],
 "glutenvrij": "Gebruik een glutenvrije bloemmix.",
 "lactosevrij": "Gebruik lactosevrije of plantaardige melk en bak in olie."
@@ -1446,14 +1455,14 @@
 "naam": "Gulyásleves",
 "soort": "Hoofdgerecht",
 "beschrijving": "Stevige soep met rundvlees, aardappel en veel paprikapoeder.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: ca. 2 liter (5 kommen).",
 "ingredienten": [
-"rundvlees",
-"aardappel",
-"ui",
-"paprikapoeder",
-"wortel",
-"tomaat"
+"700 g rundvlees",
+"700 g aardappel",
+"2 uien",
+"3 el paprikapoeder",
+"2 wortels",
+"2 tomaten"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer de bouillon.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1462,13 +1471,13 @@
 "naam": "Lecsó",
 "soort": "Bijgerecht",
 "beschrijving": "Gestoofde paprika, tomaat en ui, soms met ei of worst.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 120 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,2 kg).",
 "ingredienten": [
-"paprika",
-"tomaat",
-"ui",
-"paprikapoeder",
-"ei"
+"6 paprika's",
+"500 g tomaat",
+"2 uien",
+"2 el paprikapoeder",
+"5 eieren"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer de worst als je die toevoegt.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1477,13 +1486,13 @@
 "naam": "Csirkepaprikás",
 "soort": "Hoofdgerecht",
 "beschrijving": "Kip in een saus van paprika en zure room.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,5 kg).",
 "ingredienten": [
-"kip",
-"ui",
-"paprikapoeder",
-"tomaat",
-"zure room"
+"1,2 kg kip",
+"2 uien",
+"2 el paprikapoeder",
+"2 tomaten",
+"200 ml zure room"
 ],
 "glutenvrij": "Van nature glutenvrij, zonder bloem. Serveer met rijst of aardappel.",
 "lactosevrij": "Gebruik plantaardige of lactosevrije zure room."
@@ -1498,15 +1507,15 @@
 "naam": "Ciorbă de perișoare",
 "soort": "Voorgerecht",
 "beschrijving": "Frisse zure soep met gehaktballetjes en groenten.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: ca. 1,75 liter (5 kommen).",
 "ingredienten": [
-"gehakt",
-"rijst",
-"wortel",
-"ui",
-"tomaat",
-"citroen of azijn",
-"peterselie"
+"500 g gehakt",
+"80 g rijst",
+"2 wortels",
+"2 uien",
+"400 g tomatenblokjes (1 blik)",
+"2 el citroensap of azijn",
+"1 bosje peterselie"
 ],
 "glutenvrij": "Gebruik rijst in de balletjes, geen paneermeel. Controleer de bouillon.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1515,13 +1524,13 @@
 "naam": "Sarmale",
 "soort": "Hoofdgerecht",
 "beschrijving": "Koolrolletjes gevuld met gehakt en rijst.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: ca. 20 rolletjes (4 per persoon).",
 "ingredienten": [
-"zuurkoolbladeren of kool",
-"gehakt",
-"rijst",
-"ui",
-"tomatenpuree"
+"20 grote zuurkool- of koolbladeren (ca. 1 kg)",
+"600 g gehakt",
+"100 g rijst",
+"1 ui",
+"2 el tomatenpuree"
 ],
 "glutenvrij": "Van nature glutenvrij.",
 "lactosevrij": "Van nature lactosevrij."
@@ -1530,13 +1539,13 @@
 "naam": "Mămăligă cu brânză",
 "soort": "Bijgerecht",
 "beschrijving": "Zachte maïspap met kaas.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 120 g.",
+"hoeveelheid": "Voor 5 personen: 5 porties (ca. 1,2 kg met kaas).",
 "ingredienten": [
-"maïsmeel (polenta)",
-"water",
-"zout",
-"kaas",
-"zure room"
+"300 g maïsmeel (polenta)",
+"1,2 liter water",
+"1 tl zout",
+"150 g kaas",
+"150 g zure room"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer of de polenta zonder gluten is gemaakt.",
 "lactosevrij": "Gebruik plantaardige of lactosevrije kaas en laat de zure room weg."
@@ -1551,15 +1560,15 @@
 "naam": "Borsjtsj",
 "soort": "Voorgerecht",
 "beschrijving": "Rode bietensoep met kool, aardappel en dille.",
-"hoeveelheid": "Voor 5 personen: 5 kleine porties van ca. 125 g (soep: ca. 1,25 liter).",
+"hoeveelheid": "Voor 5 personen: ca. 2 liter (5 kommen).",
 "ingredienten": [
-"rode bieten",
-"kool",
-"aardappel",
-"wortel",
-"ui",
-"tomatenpuree",
-"dille"
+"500 g rode bieten",
+"300 g kool",
+"400 g aardappel",
+"2 wortels",
+"1 ui",
+"2 el tomatenpuree",
+"1 bosje dille"
 ],
 "glutenvrij": "Van nature glutenvrij. Controleer de bouillon.",
 "lactosevrij": "Van nature lactosevrij. Serveer zonder zure room, of met een plantaardige variant."
@@ -1568,14 +1577,14 @@
 "naam": "Kip Kiev",
 "soort": "Hoofdgerecht",
 "beschrijving": "Kipfilet gevuld met knoflook-kruidenboter, gepaneerd en gebakken.",
-"hoeveelheid": "Voor 5 personen: 5 volle porties, ca. 1,5 kg in totaal (ca. 300 g per persoon).",
+"hoeveelheid": "Voor 5 personen: 5 stuks (ca. 160 g kip per persoon).",
 "ingredienten": [
-"kipfilet",
-"boter",
-"knoflook",
-"dille",
-"ei",
-"paneermeel"
+"800 g kipfilet (5 stuks)",
+"100 g boter",
+"3 tenen knoflook",
+"1 bosje dille",
+"2 eieren",
+"100 g paneermeel"
 ],
 "glutenvrij": "Gebruik glutenvrij paneermeel.",
 "lactosevrij": "Gebruik plantaardige boter voor de vulling."
@@ -1584,13 +1593,13 @@
 "naam": "Syrnyky",
 "soort": "Nagerecht",
 "beschrijving": "Kleine kwarkpannenkoekjes met jam.",
-"hoeveelheid": "Voor 5 personen: 5 porties van ca. 100 g.",
+"hoeveelheid": "Voor 5 personen: ca. 15 stuks (3 per persoon).",
 "ingredienten": [
-"kwark of verse kaas",
-"ei",
-"bloem of griesmeel",
-"suiker",
-"jam"
+"500 g kwark of verse kaas",
+"2 eieren",
+"100 g bloem of griesmeel",
+"3 el suiker",
+"150 g jam"
 ],
 "glutenvrij": "Gebruik rijstmeel of een glutenvrije bloemmix, geen griesmeel.",
 "lactosevrij": "Gebruik lactosevrije kwark of een plantaardige variant."
