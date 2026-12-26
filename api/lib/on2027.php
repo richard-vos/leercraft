@@ -29,7 +29,7 @@ function on2027_ensure_table(PDO $pdo): void
         land_id VARCHAR(40) NULL,
         gerechten VARCHAR(10) NULL,
         wissels TINYINT UNSIGNED NOT NULL DEFAULT 0,
-        vorige_landen VARCHAR(600) NOT NULL DEFAULT '',
+        vorige_landen VARCHAR(600) NULL,
         token_hash CHAR(64) NULL,
         ip_hash CHAR(64) NOT NULL,
         created_at DATETIME NOT NULL,
