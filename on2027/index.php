@@ -68,7 +68,6 @@ a{color:#7a2fd0}
 <p>We gaan samen eten, met een gerecht uit de hele wereld. Meld je aan, dan krijg je een land toegewezen en maak je
 <b>2 of 3 gerechtjes</b> uit dat land, elk voor <b>5 personen</b>. Je mag ook je eigen gerecht uit dat land inbrengen. Alle gerechten zijn eenvoudig te maken met gewone ingrediënten en hebben een
 <b>glutenvrije en lactosevrije</b> variant.</p>
-<p><a class="btn" href="/on2027/smaakmakers-zonder-grenzen-2027.pdf" download>✨ PDF downloaden: alle 30 landen en gerechten ✨</a></p>
 
 <section id="mijn" class="card" hidden>
   <h2 style="margin-top:0">Jouw land</h2>
@@ -136,6 +135,7 @@ a{color:#7a2fd0}
 <?php endforeach; ?>
 <p><small>Dit zijn praktische tips, geen medisch advies. Lees altijd de etiketten van bouillon, sojasaus, kruidenmixen,
 worst en saus, en gebruik schoon keukengerei bij coeliakie of een ernstige allergie.</small></p>
+<p style="text-align:center;margin-top:28px"><a class="btn" href="/on2027/smaakmakers-zonder-grenzen-2027.pdf" download>✨ PDF downloaden: alle 30 landen en gerechten ✨</a></p>
 </main>
 
 <script>
