@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"c:/Users/Richard Vos/leercraft\" && sed -i \"s#find api tests spellen winkel -name#find api tests spellen winkel on2027 -name#\" .github/workflows/test-database.yml && sed -n 34p .github/workflows/test-database.yml)",
+      "Bash(grep -v \"\\\\.pdf$\")",
+      "Bash(xargs sed -i \"s/Wereldse tafel 2027/Smaakmakers zonder grenzen 2027/g\")",
+      "Bash(py -3 scripts/build-on2027-pdf.py)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\Richard Vos\\leercraft\\.github\\workflows"
+    ]
+  }
+}
